@@ -1,0 +1,13 @@
+{
+  "name": "yandere-hide-seek-relay",
+  "version": "1.0.0",
+  "description": "Lightweight dual-transport (TCP + HTTP/HTTPS) 6-char room code relay server for Yandere Hide & Seek 2P",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
