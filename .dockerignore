@@ -1,0 +1,5 @@
+node_modules
+*.log
+.git
+.env
+DEPLOY_ES.md
